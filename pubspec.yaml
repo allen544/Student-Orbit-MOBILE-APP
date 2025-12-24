@@ -1,0 +1,31 @@
+name: student_app
+description: A new Flutter project.
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  http: ^1.2.2
+  image_picker: ^1.1.2
+  cupertino_icons: ^1.0.8
+  flutter_secure_storage: ^9.2.4    
+  intl: ^0.19.0   
+  file_picker: ^10.3.7
+  url_launcher: ^6.1.10
+  open_file: ^3.2.1    # opens files with native apps
+  path_provider: ^2.0.11
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/student_orbit_logo.png
